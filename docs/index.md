@@ -17,7 +17,7 @@ your validators, and so on.
 
 ## Support
 
-This version of express-validator requires that your application is running on [Node.js 14+](https://nodejs.org/docs/latest-v14.x/api/).  
+This version of express-validator requires that your application is running on [Node.js 24+](https://nodejs.org/docs/latest-v24.x/api/).  
 It's also verified to work with [express.js 4.x](https://expressjs.com/en/4x/api.html).
 
 Note that, despite the name, express-validator might work with libraries that aren't express.js.
