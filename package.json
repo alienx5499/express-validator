@@ -38,7 +38,7 @@
     "lint": "eslint src && prettier -c ."
   },
   "engines": {
-    "node": ">= 14.0.0"
+    "node": ">= 24"
   },
   "dependencies": {
     "lodash": "^4.18.1",
